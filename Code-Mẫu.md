@@ -11,7 +11,7 @@ flowchart TD
 
 
 ```
-#Sequence
+# Sequence
 
 ```mermaid
 sequenceDiagram
@@ -20,7 +20,7 @@ sequenceDiagram
     John-->>-Alice: Hi Alice, I can hear you!
     John-->>-Alice: I feel great!
 ```
-#State
+# State
 ```mermaid
 stateDiagram-v2
     [*] --> Still
