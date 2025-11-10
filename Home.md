@@ -2,7 +2,7 @@
 
 1. Tạo Trang Riêng: Nhấn **'New Page'**.
 2. Đặt Tên Trang: Yêu cầu đặt tên theo quy tắc:
- **Nhóm:** Nhom_[Đài] (Ví dụ: Nhom_TNN, Nhom_QNN, Nhom_ĐHA, Nhom_DNG, Nhom_XVT) 
+ **Nhóm:** Nhom_[Đài]_[Tên đơn vị] (Ví dụ: Nhóm_TNN_Đài VT Tây Nguyên) 
 **Cá nhân:** HV_[Đài]_[Tên Học Viên]
 3. Thực hành: Dán code Mermaid của bài tập vào trang này -> Save Page (Commit)
 
