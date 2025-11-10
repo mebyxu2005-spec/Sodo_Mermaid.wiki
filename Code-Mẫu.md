@@ -1,5 +1,5 @@
 
-# Code Mẫu Tuyến Chính
+# Code Mẫu
 
 
 ```mermaid
