@@ -1,9 +1,6 @@
-
-# Code Mẫu
-
+# Flowchart
 
 ```mermaid
-
 
 flowchart TD
     A[Christmas] -->|Get money| B(Go shopping)
@@ -14,6 +11,7 @@ flowchart TD
 
 
 ```
+#Sequence
 
 ```mermaid
 sequenceDiagram
@@ -22,4 +20,13 @@ sequenceDiagram
     John-->>-Alice: Hi Alice, I can hear you!
     John-->>-Alice: I feel great!
 ```
-#Hướng Dẫn Thực Hành Cho Nhóm
+#State
+```mermaid
+stateDiagram-v2
+    [*] --> Still
+    Still --> [*]
+    Still --> Moving
+    Moving --> Still
+    Moving --> Crash
+    Crash --> [*]
+```
